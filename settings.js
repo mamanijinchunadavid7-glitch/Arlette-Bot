@@ -5,12 +5,12 @@ import fs from "fs"
 global.botNumber = ""
 
 global.owner = [
-  "573114910796",
-  "819095203873",
-  "5216671548329"
+  "+51930271596",
+  "+51930271596",
+  "+51930271596"
 ]
 
-global.suittag = ["573114910796"] 
+global.suittag = ["+51930271596"] 
 global.prems = []
 
 global.libreria = "Baileys Multi Device"
